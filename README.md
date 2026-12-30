@@ -1,17 +1,17 @@
 <h1 align="center">Hey, I'm bumch1e!</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bumch1e/">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-111?style=flat-square&logo=linkedin&logoColor=C94B55" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/bumch1e/" style="text-decoration:none;">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-111?style=flat-square&logo=linkedin&logoColor=C94B55" alt="LinkedIn" style="display:block;"/>
   </a>
-  <a href="https://github.com/bumch1e/bumch1e-cv/blob/main/Benjamin_Echeverria_CV.png">
-    <img src="https://custom-icon-badges.demolab.com/badge/CV-111?style=flat-square&logo=file-text&logoColor=C94B55&logoSource=feather" alt="CV"/>
+  <a href="https://github.com/bumch1e/bumch1e-cv/blob/main/Benjamin_Echeverria_CV.png" style="text-decoration:none;">
+    <img src="https://custom-icon-badges.demolab.com/badge/CV-111?style=flat-square&logo=file-text&logoColor=C94B55&logoSource=feather" alt="CV" style="display:block;"/>
   </a>
-  <a href="mailto:becheverriaar@gmail.com">
-    <img src="https://custom-icon-badges.demolab.com/badge/Email-111?style=flat-square&logo=mail&logoColor=C94B55&logoSource=feather" alt="Email"/>
+  <a href="mailto:becheverriaar@gmail.com" style="text-decoration:none;">
+    <img src="https://custom-icon-badges.demolab.com/badge/Email-111?style=flat-square&logo=mail&logoColor=C94B55&logoSource=feather" alt="Email" style="display:block;"/>
   </a>
-  <a href="#">
-    <img src="https://custom-icon-badges.demolab.com/badge/Website-111?style=flat-square&logo=globe&logoColor=C94B55&logoSource=feather" alt="Website"/>
+  <a href="#" style="text-decoration:none;">
+    <img src="https://custom-icon-badges.demolab.com/badge/Website-111?style=flat-square&logo=globe&logoColor=C94B55&logoSource=feather" alt="Website" style="display:block;"/>
   </a>
 </p>
 
@@ -43,9 +43,7 @@ website to see what I've been working on!
 ![c](https://img.shields.io/static/v1?logo=c&label=&message=C&color=36465D&logoColor=C94B55&style=flat-square)
 ![c++](https://img.shields.io/static/v1?logo=cplusplus&label=&message=C%2B%2B&color=36465D&logoColor=C94B55&style=flat-square)
 ![bash](https://img.shields.io/static/v1?logo=gnubash&label=&message=bash&color=36465D&logoColor=C94B55&style=flat-square)
-
 &nbsp;&nbsp;
-
 ![tools](https://img.shields.io/static/v1?label=&message=tools:&color=111&style=flat-square)
 ![linux](https://img.shields.io/static/v1?logo=linux&label=&message=Linux&color=36465D&logoColor=C94B55&style=flat-square)
 ![docker](https://img.shields.io/static/v1?logo=docker&label=&message=docker&color=36465D&logoColor=C94B55&style=flat-square)
