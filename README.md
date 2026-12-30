@@ -34,6 +34,8 @@ website to see what I've been working on!
 - FOSS whenever possible!
 - Open to chat. Ask me anything!
 
+<img align="right" alt="png" width="250px" src="sisyphus.png" />
+
 ---
 
 <h3>Tech stack</h3>
