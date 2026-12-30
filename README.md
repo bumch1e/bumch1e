@@ -1,6 +1,5 @@
 <h1 align="center">Hey, I'm bumch1e!</h1>
 
-```html
 <p align="center">
   <a href="https://www.linkedin.com/in/bumch1e/">
     <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-111?style=flat-square&logo=linkedin&logoColor=C94B55" alt="LinkedIn"/>
@@ -16,7 +15,6 @@
   </a>
 </p>
 
-```
 ---
 
 <h3>About me</h3>
