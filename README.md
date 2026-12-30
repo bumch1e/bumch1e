@@ -28,13 +28,17 @@ website to see what I've been working on!
 
 <h3>Personal stuff</h3>
 
+
+<img align="right" alt="png" width="250" src="sisyphus.png" />
+
 - I'm studiyng at UTFSM (Fifth year)
 - Music enthusiast (I'm always happy to hear any recommendation!)
 - Distro hopper (not particularly proud of it...)
 - FOSS whenever possible!
 - Open to chat. Ask me anything!
 
-<img align="right" alt="png" width="250px" src="sisyphus.png" />
+
+<br clear="right" />
 
 ---
 
