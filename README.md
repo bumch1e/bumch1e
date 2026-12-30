@@ -1,22 +1,22 @@
 <h1 align="center">Hey, I'm bumch1e!</h1>
 
+```html
 <p align="center">
   <a href="https://www.linkedin.com/in/bumch1e/">
-    <img src="https://cdn.simpleicons.org/linkedin/C94B55" width="30" alt="LinkedIn"/>
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-111?style=flat-square&logo=linkedin&logoColor=C94B55" alt="LinkedIn"/>
   </a>
-  &nbsp;
   <a href="https://github.com/bumch1e/bumch1e-cv/blob/main/Benjamin_Echeverria_CV.png">
-    <img src="https://img.icons8.com/material-outlined/30/C94B55/parse-from-clipboard.png" alt="CV"/>
+    <img src="https://custom-icon-badges.demolab.com/badge/CV-111?style=flat-square&logo=file-text&logoColor=C94B55&logoSource=feather" alt="CV"/>
   </a>
-  &nbsp;
   <a href="mailto:becheverriaar@gmail.com">
-    <img src="https://img.icons8.com/ios-glyphs/30/C94B55/new-post.png" alt="Email"/>
+    <img src="https://custom-icon-badges.demolab.com/badge/Email-111?style=flat-square&logo=mail&logoColor=C94B55&logoSource=feather" alt="Email"/>
   </a>
-  &nbsp;
-  <a href="https://bumch1e.dev">
-    <img src="https://cdn.simpleicons.org/internetexplorer/C94B55" width="30" alt="Website"/>
+  <a href="#">
+    <img src="https://custom-icon-badges.demolab.com/badge/Website-111?style=flat-square&logo=globe&logoColor=C94B55&logoSource=feather" alt="Website"/>
   </a>
 </p>
+
+```
 ---
 
 <h3>About me</h3>
@@ -46,7 +46,7 @@ website to see what I've been working on!
 ![c++](https://img.shields.io/static/v1?logo=cplusplus&label=&message=C%2B%2B&color=36465D&logoColor=C94B55&style=flat-square)
 ![bash](https://img.shields.io/static/v1?logo=gnubash&label=&message=bash&color=36465D&logoColor=C94B55&style=flat-square)
 
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 
 ![tools](https://img.shields.io/static/v1?label=&message=tools:&color=111&style=flat-square)
 ![linux](https://img.shields.io/static/v1?logo=linux&label=&message=Linux&color=36465D&logoColor=C94B55&style=flat-square)
